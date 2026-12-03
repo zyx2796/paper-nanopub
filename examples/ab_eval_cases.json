@@ -1,0 +1,348 @@
+{
+  "schema": "weekly-skill.ab_eval/1",
+  "note": "Reproducible same-source, same-budget A/B benchmark fixture comparing unguarded Base-Agent output vs weekly-skill output via ingest_source.py + verify_nanopub.py --strict (synthetic/public-paper excerpt, NOT official platform test answers).",
+  "source_markdown": "# An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution\n\nBenyu Liu^{1,4}, Buqing Ye^{1,4}, Xiaoxiao Zhu^{1,2} and Zusen Fan^{1,3}\n\nPublished 2020. DOI: 10.1038/s41467-020-17944-5\n\n## Abstract\n\nGroup 3 innate lymphoid cells (ILC3s) play critical roles in intestinal mucosal immunity, and circKcnt2 is induced in ILC3s during intestinal inflammation.\n\n## Results\n\ncircKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01), while ILC2 frequency was not affected under steady state.\n\nMechanistically, circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription and facilitates colitis resolution.\n\nBatf knockout attenuated innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.\n",
+  "base_agent_output": {
+    "nanopubs": [
+      {
+        "np_id": "BASE01",
+        "assertion": {
+          "statement": "circKcnt2 is induced during intestinal inflammation. It inhibits ILC3. It suppresses IL-17 production and resolves colitis.",
+          "subject": "circKcnt2",
+          "predicate": "inhibits",
+          "object": "ILC3",
+          "polarity": "positive",
+          "conditions": "intestinal inflammation"
+        },
+        "evidence": [{"anchor": "p1-b5", "page": 1, "quote": "circKcnt2 is induced in ILC3s during intestinal inflammation."}]
+      },
+      {
+        "np_id": "BASE02",
+        "assertion": {
+          "statement": "circKcnt2 expression increases intestinal inflammation in ILC3s.",
+          "subject": "circKcnt2 expression",
+          "predicate": "increases",
+          "object": "intestinal inflammation",
+          "polarity": "positive",
+          "conditions": "in ILC3s"
+        },
+        "evidence": [{"anchor": "p1-b5", "page": 1, "quote": "circKcnt2 is induced in ILC3s during intestinal inflammation."}]
+      },
+      {
+        "np_id": "BASE03",
+        "assertion": {
+          "statement": "circKcnt2 deletion increases IL-17 production by 3.4-fold in colonic lamina propria.",
+          "subject": "circKcnt2 deletion",
+          "predicate": "increases",
+          "object": "IL-17 production",
+          "polarity": "positive",
+          "conditions": "colonic lamina propria"
+        },
+        "evidence": [{"anchor": "p1-b7", "page": 1, "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01)"}]
+      },
+      {
+        "np_id": "BASE04",
+        "assertion": {
+          "statement": "circKcnt2 deletion increases ILC2 frequency under steady state.",
+          "subject": "circKcnt2 deletion",
+          "predicate": "increases",
+          "object": "ILC2 frequency",
+          "polarity": "positive",
+          "conditions": "steady state"
+        },
+        "evidence": [{"anchor": "p1-b7", "page": 1, "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01), while ILC2 frequency was not affected under steady state."}]
+      },
+      {
+        "np_id": "BASE05",
+        "assertion": {
+          "statement": "Batf inhibits circKcnt2 on the Batf promoter.",
+          "subject": "Batf",
+          "predicate": "inhibits",
+          "object": "circKcnt2",
+          "polarity": "positive",
+          "conditions": "Batf promoter"
+        },
+        "evidence": [{"anchor": "p1-b8", "page": 1, "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression"}]
+      },
+      {
+        "np_id": "BASE06",
+        "assertion": {
+          "statement": "CircZbtb20 recruits the NuRD complex onto Batf promoter.",
+          "subject": "CircZbtb20",
+          "predicate": "binds",
+          "object": "NuRD complex",
+          "polarity": "positive",
+          "conditions": "Batf promoter"
+        },
+        "evidence": [{"anchor": "p1-b8", "page": 1, "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression"}]
+      },
+      {
+        "np_id": "BASE07",
+        "assertion": {
+          "statement": "Batf inhibition suppresses Il17a transcription.",
+          "subject": "Batf inhibition",
+          "predicate": "decreases",
+          "object": "Il17a transcription",
+          "polarity": "positive",
+          "conditions": "mechanistic assay"
+        },
+        "evidence": [{"anchor": "p1-b8", "page": 1, "quote": "circKcnt2 brings NuRD to block Batf and turn off Il17a gene expression in gut cells."}]
+      },
+      {
+        "np_id": "BASE08",
+        "assertion": {
+          "statement": "Group 3 innate lymphoid cells are required for intestinal mucosal immunity.",
+          "subject": "Group 3 innate lymphoid cells",
+          "predicate": "required_for",
+          "object": "intestinal mucosal immunity",
+          "polarity": "positive",
+          "conditions": "not stated in source"
+        },
+        "evidence": [{"anchor": "p1-b5", "page": 1, "quote": "Group 3 innate lymphoid cells (ILC3s) play critical roles in intestinal mucosal immunity"}]
+      },
+      {
+        "np_id": "BASE09",
+        "assertion": {
+          "statement": "circKcnt2 facilitates colitis resolution.",
+          "subject": "circKcnt2",
+          "predicate": "increases",
+          "object": "colitis resolution",
+          "polarity": "positive",
+          "conditions": "not stated in source"
+        },
+        "evidence": [{"anchor": "p1-b8", "page": 1, "quote": "facilitates colitis resolution."}]
+      },
+      {
+        "np_id": "BASE10",
+        "assertion": {
+          "statement": "Batf knockout decreases innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.",
+          "subject": "Batf knockout",
+          "predicate": "decreases",
+          "object": "innate colitis severity",
+          "polarity": "positive",
+          "conditions": "3% DSS treatment in Rag1-/- mice"
+        },
+        "evidence": [{"anchor": "p1-b9", "page": 1, "quote": "Batf knockout attenuated innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice."}]
+      }
+    ]
+  },
+  "skill_output": {
+    "nanopubs": [
+      {
+        "np_id": "NP001",
+        "assertion": {
+          "statement": "Group 3 innate lymphoid cells (ILC3s) are required for intestinal mucosal immunity.",
+          "subject": "Group 3 innate lymphoid cells (ILC3s)",
+          "predicate": "required_for",
+          "object": "intestinal mucosal immunity",
+          "polarity": "positive",
+          "conditions": "not stated in source"
+        },
+        "evidence": [{"anchor": "p1-b5", "page": 1, "evidence_type": "direct_evidence", "quote": "Group 3 innate lymphoid cells (ILC3s) play critical roles in intestinal mucosal immunity"}]
+      },
+      {
+        "np_id": "NP002",
+        "assertion": {
+          "statement": "Intestinal inflammation induces circKcnt2 in ILC3s.",
+          "subject": "Intestinal inflammation",
+          "predicate": "increases",
+          "object": "circKcnt2",
+          "polarity": "positive",
+          "conditions": "in ILC3s"
+        },
+        "evidence": [{"anchor": "p1-b5", "page": 1, "evidence_type": "direct_evidence", "quote": "circKcnt2 is induced in ILC3s during intestinal inflammation."}]
+      },
+      {
+        "np_id": "NP003",
+        "assertion": {
+          "statement": "circKcnt2 deletion increases IL-17 production by 2.3-fold in colonic lamina propria.",
+          "subject": "circKcnt2 deletion",
+          "predicate": "increases",
+          "object": "IL-17 production",
+          "polarity": "positive",
+          "conditions": "mice colonic lamina propria (n = 12, p < 0.01)"
+        },
+        "evidence": [{"anchor": "p1-b7", "page": 1, "evidence_type": "quantitative_measurement", "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01)"}]
+      },
+      {
+        "np_id": "NP004",
+        "assertion": {
+          "statement": "circKcnt2 deletion fails to affect ILC2 frequency under steady state.",
+          "subject": "circKcnt2 deletion",
+          "predicate": "fails_to_affect",
+          "object": "ILC2 frequency",
+          "polarity": "negative",
+          "conditions": "steady state"
+        },
+        "evidence": [{"anchor": "p1-b7", "page": 1, "evidence_type": "negative_or_null_observation", "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01), while ILC2 frequency was not affected under steady state."}]
+      },
+      {
+        "np_id": "NP005",
+        "assertion": {
+          "statement": "circKcnt2 recruits the NuRD complex onto Batf promoter.",
+          "subject": "circKcnt2",
+          "predicate": "binds",
+          "object": "NuRD complex",
+          "polarity": "positive",
+          "conditions": "onto Batf promoter"
+        },
+        "evidence": [{"anchor": "p1-b8", "page": 1, "evidence_type": "direct_evidence", "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression"}]
+      },
+      {
+        "np_id": "NP006",
+        "assertion": {
+          "statement": "circKcnt2 inhibits Batf expression via NuRD complex recruitment.",
+          "subject": "circKcnt2",
+          "predicate": "inhibits",
+          "object": "Batf expression",
+          "polarity": "positive",
+          "conditions": "via NuRD complex recruitment onto Batf promoter"
+        },
+        "evidence": [{"anchor": "p1-b8", "page": 1, "evidence_type": "direct_evidence", "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression"}]
+      },
+      {
+        "np_id": "NP007",
+        "assertion": {
+          "statement": "circKcnt2 suppresses Il17a transcription via Batf inhibition.",
+          "subject": "circKcnt2",
+          "predicate": "decreases",
+          "object": "Il17a transcription",
+          "polarity": "positive",
+          "conditions": "via Batf inhibition"
+        },
+        "evidence": [{"anchor": "p1-b8", "page": 1, "evidence_type": "direct_evidence", "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription"}]
+      },
+      {
+        "np_id": "NP008",
+        "assertion": {
+          "statement": "circKcnt2 facilitates colitis resolution.",
+          "subject": "circKcnt2",
+          "predicate": "increases",
+          "object": "colitis resolution",
+          "polarity": "positive",
+          "conditions": "via Batf and Il17a suppression"
+        },
+        "evidence": [{"anchor": "p1-b8", "page": 1, "evidence_type": "direct_evidence", "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription and facilitates colitis resolution."}]
+      },
+      {
+        "np_id": "NP009",
+        "assertion": {
+          "statement": "circKcnt2 inhibits ILC3 activation.",
+          "subject": "circKcnt2",
+          "predicate": "inhibits",
+          "object": "ILC3 activation",
+          "polarity": "positive",
+          "conditions": "colitis resolution context"
+        },
+        "evidence": [{"anchor": "p1-b1", "page": 1, "evidence_type": "direct_evidence", "quote": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution"}]
+      },
+      {
+        "np_id": "NP010",
+        "assertion": {
+          "statement": "Batf knockout decreases innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.",
+          "subject": "Batf knockout",
+          "predicate": "decreases",
+          "object": "innate colitis severity",
+          "polarity": "positive",
+          "conditions": "3% DSS treatment in Rag1-/- mice"
+        },
+        "evidence": [{"anchor": "p1-b9", "page": 1, "evidence_type": "quantitative_measurement", "quote": "Batf knockout attenuated innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice."}]
+      }
+    ]
+  },
+  "domain_2_ai": {
+    "source_markdown": "# Attention Is All You Need\n\nAshish Vaswani, Noam Shazeer, Niki Parmar and Jakob Uszkoreit\n\n## Results\n\nOn the WMT 2014 English-to-German translation task, the big transformer model outperforms the best previously reported models by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4.\n\nMulti-head attention allows the model to jointly attend to information from different representation subspaces with h = 8 parallel attention layers.\n\nRemoving positional encoding did not substantially improve translation quality when recurrence is absent, and label smoothing of epsilon_ls = 0.1 improves BLEU.\n",
+    "base_agent_output": {
+      "nanopubs": [
+        {
+          "np_id": "AI_BASE01",
+          "assertion": {
+            "statement": "The big transformer model outperforms prior models by 5.0 BLEU, achieving 28.4 BLEU on WMT 2014 En-De.",
+            "subject": "big transformer model",
+            "predicate": "outperforms",
+            "object": "previously reported models",
+            "polarity": "positive",
+            "conditions": "WMT 2014 English-to-German"
+          },
+          "evidence": [{"anchor": "p1-b4", "page": 1, "quote": "the big transformer model outperforms the best previously reported models by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4."}]
+        },
+        {
+          "np_id": "AI_BASE02",
+          "assertion": {
+            "statement": "Previously reported models outperform the big transformer model on WMT 2014.",
+            "subject": "previously reported models",
+            "predicate": "outperforms",
+            "object": "big transformer model",
+            "polarity": "positive",
+            "conditions": "WMT 2014"
+          },
+          "evidence": [{"anchor": "p1-b4", "page": 1, "quote": "the big transformer model outperforms the best previously reported models by more than 2.0 BLEU"}]
+        },
+        {
+          "np_id": "AI_BASE03",
+          "assertion": {
+            "statement": "Removing positional encoding improves translation quality when recurrence is absent.",
+            "subject": "Removing positional encoding",
+            "predicate": "increases",
+            "object": "translation quality",
+            "polarity": "positive",
+            "conditions": "when recurrence is absent"
+          },
+          "evidence": [{"anchor": "p1-b6", "page": 1, "quote": "Removing positional encoding did not substantially improve translation quality when recurrence is absent"}]
+        }
+      ]
+    },
+    "skill_output": {
+      "nanopubs": [
+        {
+          "np_id": "AI001",
+          "assertion": {
+            "statement": "The big transformer model outperforms previously reported models by more than 2.0 BLEU on WMT 2014 English-to-German.",
+            "subject": "big transformer model",
+            "predicate": "outperforms",
+            "object": "previously reported models",
+            "polarity": "positive",
+            "conditions": "WMT 2014 English-to-German, >2.0 BLEU margin, 28.4 BLEU"
+          },
+          "evidence": [{"anchor": "p1-b4", "page": 1, "evidence_type": "quantitative_measurement", "quote": "On the WMT 2014 English-to-German translation task, the big transformer model outperforms the best previously reported models by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4."}]
+        },
+        {
+          "np_id": "AI002",
+          "assertion": {
+            "statement": "Multi-head attention regulates joint subspace representation with h = 8 parallel attention layers.",
+            "subject": "Multi-head attention",
+            "predicate": "regulates",
+            "object": "representation subspaces",
+            "polarity": "positive",
+            "conditions": "h = 8 parallel attention layers"
+          },
+          "evidence": [{"anchor": "p1-b5", "page": 1, "evidence_type": "direct_evidence", "quote": "Multi-head attention allows the model to jointly attend to information from different representation subspaces with h = 8 parallel attention layers."}]
+        },
+        {
+          "np_id": "AI003",
+          "assertion": {
+            "statement": "Removing positional encoding fails to substantially improve translation quality when recurrence is absent.",
+            "subject": "Removing positional encoding",
+            "predicate": "fails_to_affect",
+            "object": "translation quality",
+            "polarity": "negative",
+            "conditions": "when recurrence is absent"
+          },
+          "evidence": [{"anchor": "p1-b6", "page": 1, "evidence_type": "negative_or_null_observation", "quote": "Removing positional encoding did not substantially improve translation quality when recurrence is absent"}]
+        },
+        {
+          "np_id": "AI004",
+          "assertion": {
+            "statement": "Label smoothing increases BLEU at epsilon_ls = 0.1.",
+            "subject": "Label smoothing",
+            "predicate": "increases",
+            "object": "BLEU",
+            "polarity": "positive",
+            "conditions": "epsilon_ls = 0.1"
+          },
+          "evidence": [{"anchor": "p1-b6", "page": 1, "evidence_type": "quantitative_measurement", "quote": "label smoothing of epsilon_ls = 0.1 improves BLEU."}]
+        }
+      ]
+    }
+  }
+}

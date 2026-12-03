@@ -1,0 +1,2283 @@
+{
+  "case_id": "example-circKcnt2-10claims",
+  "status": "success",
+  "status_reason": "10 atomic nanopublication(s) verified (10 anchors passed)",
+  "sources": [
+    "circKcnt2_excerpt.md"
+  ],
+  "evidence": [
+    {
+      "np_id": "NP001",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b5",
+      "section": "Abstract",
+      "evidence_type": "direct_evidence",
+      "quote": "Group 3 innate lymphoid cells (ILC3s) play critical roles in intestinal mucosal immunity"
+    },
+    {
+      "np_id": "NP002",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b5",
+      "section": "Abstract",
+      "evidence_type": "direct_evidence",
+      "quote": "circKcnt2 is induced in ILC3s during intestinal inflammation."
+    },
+    {
+      "np_id": "NP003",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b7",
+      "section": "Results",
+      "evidence_type": "quantitative_measurement",
+      "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01)"
+    },
+    {
+      "np_id": "NP004",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b7",
+      "section": "Results",
+      "evidence_type": "negative_or_null_observation",
+      "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01), while ILC2 frequency was not affected under steady state."
+    },
+    {
+      "np_id": "NP005",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b8",
+      "section": "Results",
+      "evidence_type": "direct_evidence",
+      "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression"
+    },
+    {
+      "np_id": "NP006",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b8",
+      "section": "Results",
+      "evidence_type": "direct_evidence",
+      "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression"
+    },
+    {
+      "np_id": "NP007",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b8",
+      "section": "Results",
+      "evidence_type": "direct_evidence",
+      "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription"
+    },
+    {
+      "np_id": "NP008",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b8",
+      "section": "Results",
+      "evidence_type": "direct_evidence",
+      "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription and facilitates colitis resolution."
+    },
+    {
+      "np_id": "NP009",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b1",
+      "section": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+      "evidence_type": "direct_evidence",
+      "quote": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution"
+    },
+    {
+      "np_id": "NP010",
+      "source_file": "circKcnt2_excerpt.md",
+      "sha256": "c10e8186a75b6516",
+      "source_sha256_16": "c10e8186a75b6516",
+      "page": 1,
+      "anchor": "p1-b9",
+      "section": "Results",
+      "evidence_type": "quantitative_measurement",
+      "quote": "Batf knockout attenuated innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice."
+    }
+  ],
+  "uncertainty": [],
+  "not_reported": [],
+  "conflicts": [],
+  "artifacts": {
+    "nanopubs_json": "nanopubs.json",
+    "nanopubs_trig": "nanopubs.trig",
+    "nanopubs_nq": "nanopubs.nq",
+    "nanopubs_md": "nanopubs.md",
+    "qa_report_json": "qa_report.json"
+  },
+  "qa_summary": {
+    "all_passed": true,
+    "error_count": 0,
+    "warning_count": 0,
+    "metrics": {
+      "nanopubs_total": 10,
+      "atomic_pass_rate": 1.0,
+      "vocab_mapped_rate": 1.0,
+      "semantic_pass_rate": 1.0,
+      "evidence_total": 10,
+      "evidence_verified": 10,
+      "evidence_pass_rate": 1.0
+    }
+  },
+  "change_log": [
+    {
+      "at": "2026-11-29T13:08:54Z",
+      "action": "finalize",
+      "status": "success",
+      "nanopubs": 10,
+      "dedup_merged": 0
+    }
+  ],
+  "claims": [
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001",
+      "@type": "np:Nanopublication",
+      "np_id": "NP001",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP001",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/Group_3_innate_lymphoid_cells_ILC3s",
+            "rdfs:label": "Group 3 innate lymphoid cells (ILC3s)",
+            "http://purl.obolibrary.org/obo/RO_0002333": {
+              "@id": "https://example.org/entity/intestinal_mucosal_immunity"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/intestinal_mucosal_immunity",
+            "rdfs:label": "intestinal mucosal immunity"
+          }
+        ],
+        "statement": "Group 3 innate lymphoid cells (ILC3s) are required for intestinal mucosal immunity.",
+        "subject": "Group 3 innate lymphoid cells (ILC3s)",
+        "predicate": "required_for",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002333",
+        "object": "intestinal mucosal immunity",
+        "polarity": "positive",
+        "conditions": "not stated in source",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b5",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "Group 3 innate lymphoid cells (ILC3s) play critical roles in intestinal mucosal immunity",
+            "section": "Abstract"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002",
+      "@type": "np:Nanopublication",
+      "np_id": "NP002",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP002",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/Intestinal_inflammation",
+            "rdfs:label": "Intestinal inflammation",
+            "http://purl.obolibrary.org/obo/RO_0002213": {
+              "@id": "https://example.org/entity/circKcnt2"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2"
+          }
+        ],
+        "statement": "Intestinal inflammation induces circKcnt2 in ILC3s.",
+        "subject": "Intestinal inflammation",
+        "predicate": "increases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002213",
+        "object": "circKcnt2",
+        "polarity": "positive",
+        "conditions": "in ILC3s",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b5",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 is induced in ILC3s during intestinal inflammation.",
+            "section": "Abstract"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003",
+      "@type": "np:Nanopublication",
+      "np_id": "NP003",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP003",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2_deletion",
+            "rdfs:label": "circKcnt2 deletion",
+            "http://purl.obolibrary.org/obo/RO_0002213": {
+              "@id": "https://example.org/entity/IL_17_production"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/IL_17_production",
+            "rdfs:label": "IL-17 production"
+          }
+        ],
+        "statement": "circKcnt2 deletion increases IL-17 production by 2.3-fold in colonic lamina propria.",
+        "subject": "circKcnt2 deletion",
+        "predicate": "increases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002213",
+        "object": "IL-17 production",
+        "polarity": "positive",
+        "conditions": "mice colonic lamina propria (n = 12, p < 0.01)",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (quantitative_measurement)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b7",
+            "page": 1,
+            "evidence_type": "quantitative_measurement",
+            "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01)",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004",
+      "@type": "np:Nanopublication",
+      "np_id": "NP004",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP004",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2_deletion",
+            "rdfs:label": "circKcnt2 deletion",
+            "http://purl.obolibrary.org/obo/RO_0002334": {
+              "@id": "https://example.org/entity/ILC2_frequency"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/ILC2_frequency",
+            "rdfs:label": "ILC2 frequency"
+          }
+        ],
+        "statement": "circKcnt2 deletion fails to affect ILC2 frequency under steady state.",
+        "subject": "circKcnt2 deletion",
+        "predicate": "fails_to_affect",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002334",
+        "object": "ILC2 frequency",
+        "polarity": "negative",
+        "conditions": "steady state",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (negative_or_null_observation)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b7",
+            "page": 1,
+            "evidence_type": "negative_or_null_observation",
+            "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01), while ILC2 frequency was not affected under steady state.",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005",
+      "@type": "np:Nanopublication",
+      "np_id": "NP005",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP005",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002436": {
+              "@id": "https://example.org/entity/NuRD_complex"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/NuRD_complex",
+            "rdfs:label": "NuRD complex"
+          }
+        ],
+        "statement": "circKcnt2 recruits the NuRD complex onto Batf promoter.",
+        "subject": "circKcnt2",
+        "predicate": "binds",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002436",
+        "object": "NuRD complex",
+        "polarity": "positive",
+        "conditions": "onto Batf promoter",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b8",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006",
+      "@type": "np:Nanopublication",
+      "np_id": "NP006",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP006",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002408": {
+              "@id": "https://example.org/entity/Batf_expression"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/Batf_expression",
+            "rdfs:label": "Batf expression"
+          }
+        ],
+        "statement": "circKcnt2 inhibits Batf expression via NuRD complex recruitment.",
+        "subject": "circKcnt2",
+        "predicate": "inhibits",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002408",
+        "object": "Batf expression",
+        "polarity": "positive",
+        "conditions": "via NuRD complex recruitment onto Batf promoter",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b8",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007",
+      "@type": "np:Nanopublication",
+      "np_id": "NP007",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP007",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002212": {
+              "@id": "https://example.org/entity/Il17a_transcription"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/Il17a_transcription",
+            "rdfs:label": "Il17a transcription"
+          }
+        ],
+        "statement": "circKcnt2 suppresses Il17a transcription via Batf inhibition.",
+        "subject": "circKcnt2",
+        "predicate": "decreases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002212",
+        "object": "Il17a transcription",
+        "polarity": "positive",
+        "conditions": "via Batf inhibition",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b8",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008",
+      "@type": "np:Nanopublication",
+      "np_id": "NP008",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP008",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002213": {
+              "@id": "https://example.org/entity/colitis_resolution"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/colitis_resolution",
+            "rdfs:label": "colitis resolution"
+          }
+        ],
+        "statement": "circKcnt2 facilitates colitis resolution.",
+        "subject": "circKcnt2",
+        "predicate": "increases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002213",
+        "object": "colitis resolution",
+        "polarity": "positive",
+        "conditions": "via Batf and Il17a suppression",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b8",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription and facilitates colitis resolution.",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009",
+      "@type": "np:Nanopublication",
+      "np_id": "NP009",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP009",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002408": {
+              "@id": "https://example.org/entity/ILC3_activation"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/ILC3_activation",
+            "rdfs:label": "ILC3 activation"
+          }
+        ],
+        "statement": "circKcnt2 inhibits ILC3 activation.",
+        "subject": "circKcnt2",
+        "predicate": "inhibits",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002408",
+        "object": "ILC3 activation",
+        "polarity": "positive",
+        "conditions": "colitis resolution context",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b1",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+            "section": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010",
+      "@type": "np:Nanopublication",
+      "np_id": "NP010",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP010",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/Batf_knockout",
+            "rdfs:label": "Batf knockout",
+            "http://purl.obolibrary.org/obo/RO_0002212": {
+              "@id": "https://example.org/entity/innate_colitis_severity"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/innate_colitis_severity",
+            "rdfs:label": "innate colitis severity"
+          }
+        ],
+        "statement": "Batf knockout decreases innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.",
+        "subject": "Batf knockout",
+        "predicate": "decreases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002212",
+        "object": "innate colitis severity",
+        "polarity": "positive",
+        "conditions": "3% DSS treatment in Rag1-/- mice",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (quantitative_measurement)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b9",
+            "page": 1,
+            "evidence_type": "quantitative_measurement",
+            "quote": "Batf knockout attenuated innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    }
+  ],
+  "evidence_map": {
+    "NP001": [
+      {
+        "np_id": "NP001",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b5",
+        "section": "Abstract",
+        "evidence_type": "direct_evidence",
+        "quote": "Group 3 innate lymphoid cells (ILC3s) play critical roles in intestinal mucosal immunity"
+      }
+    ],
+    "NP002": [
+      {
+        "np_id": "NP002",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b5",
+        "section": "Abstract",
+        "evidence_type": "direct_evidence",
+        "quote": "circKcnt2 is induced in ILC3s during intestinal inflammation."
+      }
+    ],
+    "NP003": [
+      {
+        "np_id": "NP003",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b7",
+        "section": "Results",
+        "evidence_type": "quantitative_measurement",
+        "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01)"
+      }
+    ],
+    "NP004": [
+      {
+        "np_id": "NP004",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b7",
+        "section": "Results",
+        "evidence_type": "negative_or_null_observation",
+        "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01), while ILC2 frequency was not affected under steady state."
+      }
+    ],
+    "NP005": [
+      {
+        "np_id": "NP005",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b8",
+        "section": "Results",
+        "evidence_type": "direct_evidence",
+        "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression"
+      }
+    ],
+    "NP006": [
+      {
+        "np_id": "NP006",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b8",
+        "section": "Results",
+        "evidence_type": "direct_evidence",
+        "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression"
+      }
+    ],
+    "NP007": [
+      {
+        "np_id": "NP007",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b8",
+        "section": "Results",
+        "evidence_type": "direct_evidence",
+        "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription"
+      }
+    ],
+    "NP008": [
+      {
+        "np_id": "NP008",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b8",
+        "section": "Results",
+        "evidence_type": "direct_evidence",
+        "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription and facilitates colitis resolution."
+      }
+    ],
+    "NP009": [
+      {
+        "np_id": "NP009",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b1",
+        "section": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+        "evidence_type": "direct_evidence",
+        "quote": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution"
+      }
+    ],
+    "NP010": [
+      {
+        "np_id": "NP010",
+        "source_file": "circKcnt2_excerpt.md",
+        "sha256": "c10e8186a75b6516",
+        "source_sha256_16": "c10e8186a75b6516",
+        "page": 1,
+        "anchor": "p1-b9",
+        "section": "Results",
+        "evidence_type": "quantitative_measurement",
+        "quote": "Batf knockout attenuated innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice."
+      }
+    ]
+  },
+  "provenance_and_changes": {
+    "provenance": {
+      "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+      "authors": [
+        "Benyu Liu",
+        "Buqing Ye",
+        "Xiaoxiao Zhu",
+        "Zusen Fan"
+      ],
+      "year": 2020,
+      "year_source": "publication_header",
+      "doi": "10.1038/s41467-020-17944-5",
+      "source_file": "circKcnt2_excerpt.md",
+      "source_sha256_16": "c10e8186a75b6516",
+      "not_reported_fields": []
+    },
+    "change_log": [
+      {
+        "at": "2026-11-29T13:08:54Z",
+        "action": "finalize",
+        "status": "success",
+        "nanopubs": 10,
+        "dedup_merged": 0
+      }
+    ],
+    "dedup_log": []
+  },
+  "unanswered_parts": [],
+  "deliverable": "# Nanopublication 科研原子断言与证据溯源报告\n\n## 1. 来源文献元数据（Source Provenance）\n\n- **文献标题**：An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution\n- **作者列表**：Benyu Liu, Buqing Ye, Xiaoxiao Zhu, Zusen Fan\n- **发表年份**：2020 (publication_header)\n- **DOI / 唯一标识**：10.1038/s41467-020-17944-5 (源文件: `circKcnt2_excerpt.md`, SHA256-16: `c10e8186a75b6516`)\n\n## 2. 拆解与对齐统计概览\n\n- **原子 Nanopublication 总数**：**10** 条（自动去重归并冗余条目：0 条）\n- **绑定原文证据锚点总数**：**10** 处\n- **极性分布**：`{\"positive\": 9, \"negative\": 1}`\n- **证据类型分布**：`{\"direct_evidence\": 7, \"quantitative_measurement\": 2, \"negative_or_null_observation\": 1}`\n\n## 3. 原子断言总览表\n\n| ID | 主体 (Subject) | 受控关系 (Predicate) | 客体 (Object) | 极性 | 限定条件 / 范围 | 证据定位 | 置信度 |\n|-|-|-|-|-|-|-|\n| `NP001` | Group 3 innate lymphoid cells (ILC3s) | `required_for` | intestinal mucosal immunity | positive | not stated in source | `p1-b5`(p.1) | high |\n| `NP002` | Intestinal inflammation | `increases` | circKcnt2 | positive | in ILC3s | `p1-b5`(p.1) | high |\n| `NP003` | circKcnt2 deletion | `increases` | IL-17 production | positive | mice colonic lamina propria (n = 12, p < 0.01) | `p1-b7`(p.1) | high |\n| `NP004` | circKcnt2 deletion | `fails_to_affect` | ILC2 frequency | negative | steady state | `p1-b7`(p.1) | high |\n| `NP005` | circKcnt2 | `binds` | NuRD complex | positive | onto Batf promoter | `p1-b8`(p.1) | high |\n| `NP006` | circKcnt2 | `inhibits` | Batf expression | positive | via NuRD complex recruitment onto Batf promoter | `p1-b8`(p.1) | high |\n| `NP007` | circKcnt2 | `decreases` | Il17a transcription | positive | via Batf inhibition | `p1-b8`(p.1) | high |\n| `NP008` | circKcnt2 | `increases` | colitis resolution | positive | via Batf and Il17a suppression | `p1-b8`(p.1) | high |\n| `NP009` | circKcnt2 | `inhibits` | ILC3 activation | positive | colitis resolution context | `p1-b1`(p.1) | high |\n| `NP010` | Batf knockout | `decreases` | innate colitis severity | positive | 3% DSS treatment in Rag1-/- mice | `p1-b9`(p.1) | high |\n\n## 4. 逐条断言、最小充分证据与置信度依据详情\n\n### NP001 — Group 3 innate lymphoid cells (ILC3s) are required for intestinal mucosal immunity.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP001`\n- **三元组**：`Group 3 innate lymphoid cells (ILC3s)` —[`required_for` (<http://purl.obolibrary.org/obo/RO_0002333>)]→ `intestinal mucosal immunity`\n- **限定条件与极性**：条件 = `not stated in source` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)\n- **绑定原文最小充分证据**：\n  - `p1-b5`（第 1 页, 章节: Abstract，类型：`direct_evidence`）：*“Group 3 innate lymphoid cells (ILC3s) play critical roles in intestinal mucosal immunity”*\n\n### NP002 — Intestinal inflammation induces circKcnt2 in ILC3s.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP002`\n- **三元组**：`Intestinal inflammation` —[`increases` (<http://purl.obolibrary.org/obo/RO_0002213>)]→ `circKcnt2`\n- **限定条件与极性**：条件 = `in ILC3s` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)\n- **绑定原文最小充分证据**：\n  - `p1-b5`（第 1 页, 章节: Abstract，类型：`direct_evidence`）：*“circKcnt2 is induced in ILC3s during intestinal inflammation.”*\n\n### NP003 — circKcnt2 deletion increases IL-17 production by 2.3-fold in colonic lamina propria.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP003`\n- **三元组**：`circKcnt2 deletion` —[`increases` (<http://purl.obolibrary.org/obo/RO_0002213>)]→ `IL-17 production`\n- **限定条件与极性**：条件 = `mice colonic lamina propria (n = 12, p < 0.01)` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (quantitative_measurement)\n- **绑定原文最小充分证据**：\n  - `p1-b7`（第 1 页, 章节: Results，类型：`quantitative_measurement`）：*“circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01)”*\n\n### NP004 — circKcnt2 deletion fails to affect ILC2 frequency under steady state.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP004`\n- **三元组**：`circKcnt2 deletion` —[`fails_to_affect` (<http://purl.obolibrary.org/obo/RO_0002334>)]→ `ILC2 frequency`\n- **限定条件与极性**：条件 = `steady state` ｜ 极性 = `negative`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (negative_or_null_observation)\n- **绑定原文最小充分证据**：\n  - `p1-b7`（第 1 页, 章节: Results，类型：`negative_or_null_observation`）：*“circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01), while ILC2 frequency was not affected under steady state.”*\n\n### NP005 — circKcnt2 recruits the NuRD complex onto Batf promoter.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP005`\n- **三元组**：`circKcnt2` —[`binds` (<http://purl.obolibrary.org/obo/RO_0002436>)]→ `NuRD complex`\n- **限定条件与极性**：条件 = `onto Batf promoter` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)\n- **绑定原文最小充分证据**：\n  - `p1-b8`（第 1 页, 章节: Results，类型：`direct_evidence`）：*“circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression”*\n\n### NP006 — circKcnt2 inhibits Batf expression via NuRD complex recruitment.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP006`\n- **三元组**：`circKcnt2` —[`inhibits` (<http://purl.obolibrary.org/obo/RO_0002408>)]→ `Batf expression`\n- **限定条件与极性**：条件 = `via NuRD complex recruitment onto Batf promoter` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)\n- **绑定原文最小充分证据**：\n  - `p1-b8`（第 1 页, 章节: Results，类型：`direct_evidence`）：*“circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression”*\n\n### NP007 — circKcnt2 suppresses Il17a transcription via Batf inhibition.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP007`\n- **三元组**：`circKcnt2` —[`decreases` (<http://purl.obolibrary.org/obo/RO_0002212>)]→ `Il17a transcription`\n- **限定条件与极性**：条件 = `via Batf inhibition` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)\n- **绑定原文最小充分证据**：\n  - `p1-b8`（第 1 页, 章节: Results，类型：`direct_evidence`）：*“circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription”*\n\n### NP008 — circKcnt2 facilitates colitis resolution.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP008`\n- **三元组**：`circKcnt2` —[`increases` (<http://purl.obolibrary.org/obo/RO_0002213>)]→ `colitis resolution`\n- **限定条件与极性**：条件 = `via Batf and Il17a suppression` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)\n- **绑定原文最小充分证据**：\n  - `p1-b8`（第 1 页, 章节: Results，类型：`direct_evidence`）：*“circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription and facilitates colitis resolution.”*\n\n### NP009 — circKcnt2 inhibits ILC3 activation.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP009`\n- **三元组**：`circKcnt2` —[`inhibits` (<http://purl.obolibrary.org/obo/RO_0002408>)]→ `ILC3 activation`\n- **限定条件与极性**：条件 = `colitis resolution context` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)\n- **绑定原文最小充分证据**：\n  - `p1-b1`（第 1 页, 章节: An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution，类型：`direct_evidence`）：*“An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution”*\n\n### NP010 — Batf knockout decreases innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.\n- **标识符 URI**：`https://purl.org/nanopub/temp/c10e8186a75b/NP010`\n- **三元组**：`Batf knockout` —[`decreases` (<http://purl.obolibrary.org/obo/RO_0002212>)]→ `innate colitis severity`\n- **限定条件与极性**：条件 = `3% DSS treatment in Rag1-/- mice` ｜ 极性 = `positive`\n- **置信度与依据**：**high** — Supported by 1 verbatim block-anchored evidence span(s) (quantitative_measurement)\n- **绑定原文最小充分证据**：\n  - `p1-b9`（第 1 页, 章节: Results，类型：`quantitative_measurement`）：*“Batf knockout attenuated innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.”*\n\n",
+  "parse_status": "ok",
+  "document_structure": {
+    "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+    "authors": [
+      "Benyu Liu",
+      "Buqing Ye",
+      "Xiaoxiao Zhu",
+      "Zusen Fan"
+    ],
+    "year": 2020,
+    "doi": "10.1038/s41467-020-17944-5",
+    "pages": 1,
+    "sections": [
+      {
+        "sec_id": "SEC01",
+        "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+        "anchor": "p1-b1",
+        "page_start": 1,
+        "page_end": 1,
+        "n_blocks": 3,
+        "chars": 212
+      },
+      {
+        "sec_id": "SEC02",
+        "title": "Abstract",
+        "anchor": "p1-b4",
+        "page_start": 1,
+        "page_end": 1,
+        "n_blocks": 2,
+        "chars": 163
+      },
+      {
+        "sec_id": "SEC03",
+        "title": "Results",
+        "anchor": "p1-b6",
+        "page_start": 1,
+        "page_end": 1,
+        "n_blocks": 4,
+        "chars": 446
+      }
+    ],
+    "captions": [],
+    "references_count": 0,
+    "located_blocks_count": 9
+  },
+  "provenance": {
+    "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+    "authors": [
+      "Benyu Liu",
+      "Buqing Ye",
+      "Xiaoxiao Zhu",
+      "Zusen Fan"
+    ],
+    "year": 2020,
+    "year_source": "publication_header",
+    "doi": "10.1038/s41467-020-17944-5",
+    "source_file": "circKcnt2_excerpt.md",
+    "source_sha256_16": "c10e8186a75b6516",
+    "not_reported_fields": []
+  },
+  "summary_stats": {
+    "total_nanopubs": 10,
+    "deduplicated_merged_count": 0,
+    "polarity_distribution": {
+      "positive": 9,
+      "negative": 1
+    },
+    "evidence_type_distribution": {
+      "direct_evidence": 7,
+      "quantitative_measurement": 2,
+      "negative_or_null_observation": 1
+    },
+    "total_evidence_anchors": 10
+  },
+  "nanopublications": [
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001",
+      "@type": "np:Nanopublication",
+      "np_id": "NP001",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP001",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/Group_3_innate_lymphoid_cells_ILC3s",
+            "rdfs:label": "Group 3 innate lymphoid cells (ILC3s)",
+            "http://purl.obolibrary.org/obo/RO_0002333": {
+              "@id": "https://example.org/entity/intestinal_mucosal_immunity"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/intestinal_mucosal_immunity",
+            "rdfs:label": "intestinal mucosal immunity"
+          }
+        ],
+        "statement": "Group 3 innate lymphoid cells (ILC3s) are required for intestinal mucosal immunity.",
+        "subject": "Group 3 innate lymphoid cells (ILC3s)",
+        "predicate": "required_for",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002333",
+        "object": "intestinal mucosal immunity",
+        "polarity": "positive",
+        "conditions": "not stated in source",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b5",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "Group 3 innate lymphoid cells (ILC3s) play critical roles in intestinal mucosal immunity",
+            "section": "Abstract"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP001#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002",
+      "@type": "np:Nanopublication",
+      "np_id": "NP002",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP002",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/Intestinal_inflammation",
+            "rdfs:label": "Intestinal inflammation",
+            "http://purl.obolibrary.org/obo/RO_0002213": {
+              "@id": "https://example.org/entity/circKcnt2"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2"
+          }
+        ],
+        "statement": "Intestinal inflammation induces circKcnt2 in ILC3s.",
+        "subject": "Intestinal inflammation",
+        "predicate": "increases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002213",
+        "object": "circKcnt2",
+        "polarity": "positive",
+        "conditions": "in ILC3s",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b5",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 is induced in ILC3s during intestinal inflammation.",
+            "section": "Abstract"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP002#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003",
+      "@type": "np:Nanopublication",
+      "np_id": "NP003",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP003",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2_deletion",
+            "rdfs:label": "circKcnt2 deletion",
+            "http://purl.obolibrary.org/obo/RO_0002213": {
+              "@id": "https://example.org/entity/IL_17_production"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/IL_17_production",
+            "rdfs:label": "IL-17 production"
+          }
+        ],
+        "statement": "circKcnt2 deletion increases IL-17 production by 2.3-fold in colonic lamina propria.",
+        "subject": "circKcnt2 deletion",
+        "predicate": "increases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002213",
+        "object": "IL-17 production",
+        "polarity": "positive",
+        "conditions": "mice colonic lamina propria (n = 12, p < 0.01)",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (quantitative_measurement)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b7",
+            "page": 1,
+            "evidence_type": "quantitative_measurement",
+            "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01)",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP003#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004",
+      "@type": "np:Nanopublication",
+      "np_id": "NP004",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP004",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2_deletion",
+            "rdfs:label": "circKcnt2 deletion",
+            "http://purl.obolibrary.org/obo/RO_0002334": {
+              "@id": "https://example.org/entity/ILC2_frequency"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/ILC2_frequency",
+            "rdfs:label": "ILC2 frequency"
+          }
+        ],
+        "statement": "circKcnt2 deletion fails to affect ILC2 frequency under steady state.",
+        "subject": "circKcnt2 deletion",
+        "predicate": "fails_to_affect",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002334",
+        "object": "ILC2 frequency",
+        "polarity": "negative",
+        "conditions": "steady state",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (negative_or_null_observation)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b7",
+            "page": 1,
+            "evidence_type": "negative_or_null_observation",
+            "quote": "circKcnt2 deletion in mice increased IL-17 production by 2.3-fold in colonic lamina propria (n = 12, p < 0.01), while ILC2 frequency was not affected under steady state.",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP004#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005",
+      "@type": "np:Nanopublication",
+      "np_id": "NP005",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP005",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002436": {
+              "@id": "https://example.org/entity/NuRD_complex"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/NuRD_complex",
+            "rdfs:label": "NuRD complex"
+          }
+        ],
+        "statement": "circKcnt2 recruits the NuRD complex onto Batf promoter.",
+        "subject": "circKcnt2",
+        "predicate": "binds",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002436",
+        "object": "NuRD complex",
+        "polarity": "positive",
+        "conditions": "onto Batf promoter",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b8",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP005#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006",
+      "@type": "np:Nanopublication",
+      "np_id": "NP006",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP006",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002408": {
+              "@id": "https://example.org/entity/Batf_expression"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/Batf_expression",
+            "rdfs:label": "Batf expression"
+          }
+        ],
+        "statement": "circKcnt2 inhibits Batf expression via NuRD complex recruitment.",
+        "subject": "circKcnt2",
+        "predicate": "inhibits",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002408",
+        "object": "Batf expression",
+        "polarity": "positive",
+        "conditions": "via NuRD complex recruitment onto Batf promoter",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b8",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP006#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007",
+      "@type": "np:Nanopublication",
+      "np_id": "NP007",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP007",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002212": {
+              "@id": "https://example.org/entity/Il17a_transcription"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/Il17a_transcription",
+            "rdfs:label": "Il17a transcription"
+          }
+        ],
+        "statement": "circKcnt2 suppresses Il17a transcription via Batf inhibition.",
+        "subject": "circKcnt2",
+        "predicate": "decreases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002212",
+        "object": "Il17a transcription",
+        "polarity": "positive",
+        "conditions": "via Batf inhibition",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b8",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP007#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008",
+      "@type": "np:Nanopublication",
+      "np_id": "NP008",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP008",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002213": {
+              "@id": "https://example.org/entity/colitis_resolution"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/colitis_resolution",
+            "rdfs:label": "colitis resolution"
+          }
+        ],
+        "statement": "circKcnt2 facilitates colitis resolution.",
+        "subject": "circKcnt2",
+        "predicate": "increases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002213",
+        "object": "colitis resolution",
+        "polarity": "positive",
+        "conditions": "via Batf and Il17a suppression",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b8",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "circKcnt2 recruits the NuRD complex onto Batf promoter to inhibit Batf expression, which suppresses Il17a transcription and facilitates colitis resolution.",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP008#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009",
+      "@type": "np:Nanopublication",
+      "np_id": "NP009",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP009",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/circKcnt2",
+            "rdfs:label": "circKcnt2",
+            "http://purl.obolibrary.org/obo/RO_0002408": {
+              "@id": "https://example.org/entity/ILC3_activation"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/ILC3_activation",
+            "rdfs:label": "ILC3 activation"
+          }
+        ],
+        "statement": "circKcnt2 inhibits ILC3 activation.",
+        "subject": "circKcnt2",
+        "predicate": "inhibits",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002408",
+        "object": "ILC3 activation",
+        "polarity": "positive",
+        "conditions": "colitis resolution context",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (direct_evidence)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b1",
+            "page": 1,
+            "evidence_type": "direct_evidence",
+            "quote": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+            "section": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP009#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    },
+    {
+      "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010",
+      "@type": "np:Nanopublication",
+      "np_id": "NP010",
+      "uri": "https://purl.org/nanopub/temp/c10e8186a75b/NP010",
+      "head": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#Head",
+        "@type": "np:Head",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#Head",
+        "np:hasAssertion": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#assertion"
+        },
+        "np:hasProvenance": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#provenance"
+        },
+        "np:hasPublicationInfo": {
+          "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#pubinfo"
+        },
+        "assertion": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#assertion",
+        "provenance": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#provenance",
+        "pubinfo": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#pubinfo"
+      },
+      "assertion": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#assertion",
+        "@type": "np:Assertion",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#assertion",
+        "@graph": [
+          {
+            "@id": "https://example.org/entity/Batf_knockout",
+            "rdfs:label": "Batf knockout",
+            "http://purl.obolibrary.org/obo/RO_0002212": {
+              "@id": "https://example.org/entity/innate_colitis_severity"
+            }
+          },
+          {
+            "@id": "https://example.org/entity/innate_colitis_severity",
+            "rdfs:label": "innate colitis severity"
+          }
+        ],
+        "statement": "Batf knockout decreases innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.",
+        "subject": "Batf knockout",
+        "predicate": "decreases",
+        "predicate_uri": "http://purl.obolibrary.org/obo/RO_0002212",
+        "object": "innate colitis severity",
+        "polarity": "positive",
+        "conditions": "3% DSS treatment in Rag1-/- mice",
+        "confidence": "high",
+        "confidence_rationale": "Supported by 1 verbatim block-anchored evidence span(s) (quantitative_measurement)"
+      },
+      "provenance": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#provenance",
+        "@type": "np:Provenance",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#provenance",
+        "prov:wasDerivedFrom": {
+          "@id": "https://doi.org/10.1038/s41467-020-17944-5"
+        },
+        "source": {
+          "title": "An inducible circular RNA circKcnt2 inhibits ILC3 activation to facilitate colitis resolution",
+          "authors": [
+            "Benyu Liu",
+            "Buqing Ye",
+            "Xiaoxiao Zhu",
+            "Zusen Fan"
+          ],
+          "year": 2020,
+          "year_source": "publication_header",
+          "doi": "10.1038/s41467-020-17944-5",
+          "source_file": "circKcnt2_excerpt.md",
+          "source_sha256_16": "c10e8186a75b6516",
+          "not_reported_fields": []
+        },
+        "source_uri": "https://doi.org/10.1038/s41467-020-17944-5",
+        "evidence": [
+          {
+            "anchor": "p1-b9",
+            "page": 1,
+            "evidence_type": "quantitative_measurement",
+            "quote": "Batf knockout attenuated innate colitis severity by 46.8% during 3% DSS treatment in Rag1-/- mice.",
+            "section": "Results"
+          }
+        ]
+      },
+      "pubinfo": {
+        "@id": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#pubinfo",
+        "@type": "np:PublicationInfo",
+        "graph": "https://purl.org/nanopub/temp/c10e8186a75b/NP010#pubinfo",
+        "dcterms:created": "2026-11-29T13:08:54Z",
+        "created_at": "2026-11-29T13:08:54Z",
+        "creator": "weekly-skill/nanopub-5.0.0",
+        "case_id": "example-circKcnt2-10claims"
+      }
+    }
+  ],
+  "case_status": "complete",
+  "verification": {
+    "overall": "pass",
+    "checks": [
+      {
+        "check": "contract_keys_covered",
+        "status": "pass",
+        "detail": "5/5 output_contract keys populated & type-coerced"
+      },
+      {
+        "check": "atomic_granularity",
+        "status": "pass",
+        "detail": "10 single-claim S-P-O assertions (atomic_pass_rate=1.0)"
+      },
+      {
+        "check": "anchor_and_page_valid",
+        "status": "pass",
+        "detail": "10 block anchors verified against source.json"
+      },
+      {
+        "check": "verbatim_quote_matched",
+        "status": "pass",
+        "detail": "sliding-window verbatim quote check >= 0.85"
+      },
+      {
+        "check": "numeric_fidelity",
+        "status": "pass",
+        "detail": "quote & assertion numeric tokens checked against cited source block"
+      },
+      {
+        "check": "semantic_entity_direction_polarity",
+        "status": "pass",
+        "detail": "semantic_pass_rate=1.0; 0 advisory item(s), 0 unadjudicated"
+      },
+      {
+        "check": "controlled_vocabulary_mapped",
+        "status": "pass",
+        "detail": "vocab_mapped_rate=1.0; long-tail predicates normalized to SIO_000001"
+      },
+      {
+        "check": "dedup_and_provenance_five_tuple",
+        "status": "pass",
+        "detail": "5-tuple (source_file+sha256+page+anchor+quote) complete=True; 0 duplicate(s) merged"
+      },
+      {
+        "check": "uncertainty_honestly_declared",
+        "status": "pass",
+        "detail": "not_reported=0, uncertainty=0, conflicts=0"
+      }
+    ]
+  }
+}

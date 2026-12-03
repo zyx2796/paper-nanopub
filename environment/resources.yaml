@@ -1,0 +1,74 @@
+# Resource manifest for Harbor evaluation harness.
+# All paths are relative to this directory (environment/).
+schema: weekly-skill.resources/1
+
+skill:
+  name: weekly-skill
+  version: "5.0.0"
+  entrypoint: ../SKILL.md
+
+runtime:
+  python: ">=3.9"
+  required: []
+  recommended:
+    - name: pymupdf
+      why: 12pt-gutter two-column PDF parsing, provenance metadata, and flagged-page rendering
+      fallback: pypdf -> pdftotext (poppler-utils) -> stdlib zlib stream parser
+    - name: pypdf
+      why: pure-Python PDF fallback when PyMuPDF is absent
+    - name: pillow
+      why: image handling for OCR when PDF has no text layer
+  optional:
+    - name: reportlab
+      why: runtime synthetic PDF generation in scripts/selftest.py (not required at runtime)
+  system:
+    - name: pdftotext
+      package: poppler-utils
+      why: CLI fallback backend for PDF text extraction
+    - name: tesseract
+      package: tesseract-ocr
+      why: OCR engine for scanned PDF pages without text layers
+
+files:
+  - path: ../SKILL.md
+    kind: skill
+    required: true
+  - path: ../README.md
+    kind: doc
+  - path: ../scripts/ingest_source.py
+    kind: cli
+    role: 4-tier layout-aware PDF/HTML/MD/TXT/JSON parser, provenance & structure extractor, reading digest generator
+  - path: ../scripts/verify_nanopub.py
+    kind: cli
+    role: 2-tier 8-dimension deterministic Nanopublication verifier
+  - path: ../scripts/make_result.py
+    kind: cli
+    role: zero-null runtime contract mapper, 4-graph JSON-LD + W3C TriG + N-Quads + Markdown serializer & QA-bound result.json validator
+  - path: ../scripts/selftest.py
+    kind: test
+    role: 38-suite automated regression & adversarial Nanopublication verification suite
+  - path: ../scripts/benchmark_compare.py
+    kind: benchmark
+    role: local parsing, pagination-ablation, and reproducible Base-vs-Skill A/B benchmark (--ab-eval)
+  - path: ../references/controlled_vocabulary.json
+    kind: vocabulary
+  - path: ../references/field_dictionary.md
+    kind: doc
+  - path: ../references/method.md
+    kind: doc
+  - path: ../references/failure_modes.md
+    kind: doc
+  - path: ../references/benchmark_results.md
+    kind: benchmark
+  - path: ../references/real_validation.md
+    kind: benchmark
+  - path: ../references/real_ab.md
+    kind: benchmark
+  - path: ../examples/minimal_example.md
+    kind: example
+  - path: ../examples/sample_20_assertions.json
+    kind: example
+  - path: ../examples/ab_eval_cases.json
+    kind: benchmark_fixture
+  - path: ../examples/result.example.json
+    kind: example

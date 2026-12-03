@@ -1,0 +1,42 @@
+{
+  "schema": "weekly-skill.nanopub_vocab/4",
+  "version": "5.0.0",
+  "fallback_predicate": {
+    "uri": "http://semanticscience.org/resource/SIO_000001",
+    "label": "is related to (domain-specific normalized predicate)"
+  },
+  "predicates": {
+    "increases": {"uri": "http://purl.obolibrary.org/obo/RO_0002213", "label": "positively regulates / increases", "synonyms": ["enhances", "elevates", "promotes", "boosts", "induces", "augments", "facilitates", "amplifies", "improves"]},
+    "decreases": {"uri": "http://purl.obolibrary.org/obo/RO_0002212", "label": "negatively regulates / decreases", "synonyms": ["reduces", "lowers", "suppresses", "attenuates", "diminishes", "alleviates", "mitigates", "impairs", "weakens"]},
+    "activates": {"uri": "http://purl.obolibrary.org/obo/RO_0002406", "label": "directly activates", "synonyms": ["triggers", "stimulates", "initiates", "turns_on"]},
+    "inhibits": {"uri": "http://purl.obolibrary.org/obo/RO_0002408", "label": "directly inhibits", "synonyms": ["blocks", "represses", "abolishes", "antagonizes", "restrains", "halts"]},
+    "upregulates": {"uri": "http://semanticscience.org/resource/SIO_001403", "label": "upregulates expression/level", "synonyms": ["overexpresses", "enriches"]},
+    "downregulates": {"uri": "http://semanticscience.org/resource/SIO_001404", "label": "downregulates expression/level", "synonyms": ["silences", "knocks_down", "depletes", "ablates"]},
+    "binds": {"uri": "http://purl.obolibrary.org/obo/RO_0002436", "label": "molecularly interacts / binds", "synonyms": ["interacts_with", "recruits", "associates_with", "colocalizes_with", "complexes_with", "targets"]},
+    "regulates": {"uri": "http://purl.obolibrary.org/obo/RO_0002211", "label": "regulates / modulates", "synonyms": ["modulates", "controls", "mediates", "governs", "shapes", "tunes"]},
+    "causes": {"uri": "http://purl.obolibrary.org/obo/RO_0002410", "label": "causally related to", "synonyms": ["drives", "leads_to", "results_in", "induces_phenotype", "produces"]},
+    "required_for": {"uri": "http://purl.obolibrary.org/obo/RO_0002333", "label": "required for / enables", "synonyms": ["necessary_for", "essential_for", "enables", "maintains", "sustains", "supports"]},
+    "expressed_in": {"uri": "http://purl.obolibrary.org/obo/RO_0002206", "label": "expressed / localized in", "synonyms": ["enriched_in", "localized_in", "resides_in", "present_in", "detected_in"]},
+    "correlates_with": {"uri": "http://semanticscience.org/resource/SIO_000638", "label": "correlates / associated with", "synonyms": ["associated_with", "linked_to", "positively_correlates_with", "negatively_correlates_with", "co_occurs_with"]},
+    "treats": {"uri": "http://purl.obolibrary.org/obo/RO_0002606", "label": "treats / ameliorates", "synonyms": ["ameliorates", "rescues", "protects_against", "prevents", "relieves"]},
+    "outperforms": {"uri": "http://semanticscience.org/resource/SIO_001122", "label": "outperforms / superior to", "synonyms": ["surpasses", "improves_over", "exceeds", "beats"]},
+    "fails_to_affect": {"uri": "http://purl.obolibrary.org/obo/RO_0002334", "label": "does not affect / independent of", "synonyms": ["does_not_alter", "independent_of", "no_effect_on", "unaffected_by", "comparable_to"]},
+    "measures": {"uri": "http://semanticscience.org/resource/SIO_000215", "label": "measures / evaluates", "synonyms": ["evaluates", "assesses", "quantifies", "determines", "assays"]},
+    "phosphorylates": {"uri": "http://purl.obolibrary.org/obo/RO_0002447", "label": "phosphorylates", "synonyms": ["dephosphorylates", "methylates", "demethylates", "acetylates", "deacetylates", "ubiquitinates", "modifies"]},
+    "cleaves": {"uri": "http://purl.obolibrary.org/obo/RO_0012005", "label": "cleaves / degrades", "synonyms": ["degrades", "hydrolyzes", "digests", "destabilizes"]},
+    "stabilizes": {"uri": "http://semanticscience.org/resource/SIO_000553", "label": "stabilizes / preserves", "synonyms": ["preserves", "protects", "prolongs_half_life_of"]},
+    "catalyzes": {"uri": "http://purl.obolibrary.org/obo/RO_0002327", "label": "catalyzes / converts", "synonyms": ["converts", "transforms", "oxidizes", "reduces_chemically", "synthesizes"]},
+    "predicts": {"uri": "http://semanticscience.org/resource/SIO_000631", "label": "predicts / classifies", "synonyms": ["classifies", "estimates", "forecasts", "identifies", "detects"]},
+    "accelerates": {"uri": "http://semanticscience.org/resource/SIO_001056", "label": "accelerates / speeds up", "synonyms": ["speeds_up", "reduces_latency_of", "compresses"]}
+  },
+  "evidence_types": [
+    "direct_evidence",
+    "quantitative_measurement",
+    "indirect_inference",
+    "figure_or_table_observation",
+    "methodological_condition",
+    "comparative_benchmark",
+    "negative_or_null_observation"
+  ],
+  "polarity_values": ["positive", "negative", "neutral"]
+}
