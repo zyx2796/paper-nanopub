@@ -1,6 +1,6 @@
 ---
 name: weekly-skill
-description: Atomic Nanopublication decomposition, minimal verbatim evidence binding, 5-tuple provenance linking, controlled RO/SIO predicate mapping, auto-deduplication, and 4-Graph JSON-LD / W3C TriG / N-Quads export skill. Use whenever a task requires splitting scientific claims into falsifiable single-proposition assertions with exact page/block quotes and contract-complete result.json.
+description: "Atomic Nanopublication decomposition, minimal verbatim evidence binding, 5-tuple provenance linking, controlled RO/SIO predicate mapping, auto-deduplication, and 4-Graph JSON-LD / W3C TriG / N-Quads export skill. Use whenever a task requires splitting scientific claims into falsifiable single-proposition assertions with exact page/block quotes and contract-complete result.json."
 ---
 
 # 阅读14｜Nanopublication：原子断言拆解、最小证据绑定与四图结构化导出

@@ -1,2 +1,1 @@
 https://github.com/zyx2796/paper-nanopub
-SKILL.md

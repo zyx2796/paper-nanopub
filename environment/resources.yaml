@@ -35,6 +35,9 @@ files:
     required: true
   - path: ../README.md
     kind: doc
+  - path: ../GITHUB_URL.txt
+    kind: metadata
+    role: public GitHub repository URL for this skill
   - path: ../scripts/ingest_source.py
     kind: cli
     role: 4-tier layout-aware PDF/HTML/MD/TXT/JSON parser, provenance & structure extractor, reading digest generator
@@ -63,6 +66,9 @@ files:
   - path: ../references/real_validation.md
     kind: benchmark
   - path: ../references/real_ab.md
+  - path: ../references/transcripts/
+    kind: evidence
+    role: anonymised local A/B session transcripts backing references/real_ab.md
     kind: benchmark
   - path: ../examples/minimal_example.md
     kind: example
